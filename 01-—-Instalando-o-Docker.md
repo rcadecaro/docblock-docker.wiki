@@ -60,6 +60,7 @@ sudo systemctl status docker
 
 A saída deve ser semelhante à seguinte, mostrando que o serviço está ativo e executando:
 
+```
 Output
 ● docker.service - Docker Application Container Engine
    Loaded: loaded (/lib/systemd/system/docker.service; enabled; vendor preset: enabled)
@@ -70,4 +71,5 @@ Output
    CGroup: /system.slice/docker.service
            ├─10096 /usr/bin/dockerd -H fd://
            └─10113 docker-containerd --config /var/run/docker/containerd/containerd.toml
+```
 A instalação do Docker agora oferece não apenas o serviço Docker (daemon), mas também o utilitário de linha de comando docker ou o cliente Docker. Vamos explorar como usar o comando docker mais adiante neste tutorial.
